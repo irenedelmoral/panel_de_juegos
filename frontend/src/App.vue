@@ -12,8 +12,8 @@ import axios from "axios";
 import GameCard from "./components/GameCard.vue";
 
 const api = axios.create({
-    baseURL: "http://127.0.0.1:5000",
-    timeout: 5000,
+    baseURL: "https://threshold-polyphonic-weather-zero.trycloudflare.com",
+    timeout: 10000,
 });
 
 const games = ref<Game[]>([]);
