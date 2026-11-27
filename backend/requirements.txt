@@ -6,3 +6,4 @@ psycopg[binary]
 SQLAlchemy
 sqlalchemy-utils
 requests
+gunicorn
