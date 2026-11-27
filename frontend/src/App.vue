@@ -12,7 +12,7 @@ import axios from "axios";
 import GameCard from "./components/GameCard.vue";
 
 const api = axios.create({
-    baseURL: "https://threshold-polyphonic-weather-zero.trycloudflare.com",
+    baseURL: "https://panel-de-juegos.onrender.com",
     timeout: 10000,
 });
 
