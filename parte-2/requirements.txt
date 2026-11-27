@@ -1,8 +1,0 @@
-dotenv
-Flask
-Flask-SQLAlchemy
-flask-cors
-psycopg[binary]
-SQLAlchemy
-sqlalchemy-utils
-requests
